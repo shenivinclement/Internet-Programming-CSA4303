@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bus Tickets</title><link rel="stylesheet" href="style.css"></head>
+<body><div id="app"></div>
+<script>
+const C={
+ "key": "bus",
+ "title": "Bus Tickets",
+ "type": "booking",
+ "item": "Bus",
+ "fields": [
+  "name",
+  "route",
+  "time",
+  "category",
+  "price",
+  "stock"
+ ],
+ "seed": [
+  [
+   "Express 101",
+   "Chennai - Bengaluru",
+   "07:00",
+   "Volvo",
+   800,
+   40
+  ],
+  [
+   "Night Rider",
+   "Chennai - Madurai",
+   "22:00",
+   "Sleeper",
+   950,
+   30
+  ]
+ ],
+ "pages": {
+  "About us": "We serve students and travellers.",
+  "Contact": "help@example.com, 00000 00000",
+  "Q&A": "How do I register? Open Account and fill the form.",
+  "Privacy policy": "Data stays in this browser and is not shared."
+ },
+ "unit": "seats",
+ "seats": true,
+ "art": "<svg class=\"art\" viewBox=\"0 0 600 160\" role=\"img\" aria-label=\"Bus driving on a road\"><rect width=\"600\" height=\"160\" fill=\"#ffe3b3\"/><circle cx=\"520\" cy=\"40\" r=\"22\" fill=\"#ff9f43\" /><rect x=\"0\" y=\"135\" width=\"600\" height=\"25\" fill=\"#555\" /><path d=\"M0 148H600\" stroke=\"#fff\" stroke-width=\"3\" stroke-dasharray=\"30 20\"/><g class=\"drive\"><rect x=\"60\" y=\"60\" width=\"180\" height=\"65\" fill=\"#d63031\" rx=\"14\"/><rect x=\"75\" y=\"72\" width=\"24\" height=\"22\" fill=\"#dff3ff\" /><rect x=\"107\" y=\"72\" width=\"24\" height=\"22\" fill=\"#dff3ff\" /><rect x=\"139\" y=\"72\" width=\"24\" height=\"22\" fill=\"#dff3ff\" /><rect x=\"171\" y=\"72\" width=\"24\" height=\"22\" fill=\"#dff3ff\" /><rect x=\"203\" y=\"72\" width=\"24\" height=\"22\" fill=\"#dff3ff\" /><circle cx=\"95\" cy=\"128\" r=\"11\" fill=\"#222\" /><circle cx=\"95\" cy=\"128\" r=\"4\" fill=\"#ccc\" /><circle cx=\"205\" cy=\"128\" r=\"11\" fill=\"#222\" /><circle cx=\"205\" cy=\"128\" r=\"4\" fill=\"#ccc\" /></g></svg>",
+ "color": "#a8322a",
+ "tag": "The road is half the fun."
+};
+</script>
+<script src="app.js"></script></body></html>

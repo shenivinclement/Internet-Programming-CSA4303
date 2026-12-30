@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flight Reservation</title><link rel="stylesheet" href="style.css"></head>
+<body><div id="app"></div>
+<script>
+const C={
+ "key": "flight",
+ "title": "Flight Reservation",
+ "type": "booking",
+ "item": "Flight",
+ "fields": [
+  "name",
+  "route",
+  "time",
+  "class",
+  "price",
+  "stock"
+ ],
+ "seed": [
+  [
+   "AI 540",
+   "Chennai - Delhi",
+   "09:15",
+   "Economy",
+   5500,
+   60
+  ],
+  [
+   "6E 212",
+   "Chennai - Mumbai",
+   "18:30",
+   "Business",
+   9000,
+   12
+  ]
+ ],
+ "pages": {
+  "About us": "We serve students and travellers.",
+  "Contact": "help@example.com, 00000 00000",
+  "Q&A": "How do I register? Open Account and fill the form.",
+  "Privacy policy": "Data stays in this browser and is not shared."
+ },
+ "unit": "seats",
+ "seats": true,
+ "art": "<svg class=\"art\" viewBox=\"0 0 600 160\" role=\"img\" aria-label=\"Aeroplane flying through clouds\"><rect width=\"600\" height=\"160\" fill=\"#7ec8f2\"/><g class=\"wave\"><circle cx=\"80\" cy=\"120\" r=\"18\" fill=\"#fff\" /><circle cx=\"102\" cy=\"112\" r=\"22\" fill=\"#fff\" /><circle cx=\"126\" cy=\"120\" r=\"16\" fill=\"#fff\" /></g><g class=\"wave\"><circle cx=\"420\" cy=\"45\" r=\"18\" fill=\"#fff\" /><circle cx=\"442\" cy=\"37\" r=\"22\" fill=\"#fff\" /><circle cx=\"466\" cy=\"45\" r=\"16\" fill=\"#fff\" /></g><g class=\"drive\"><g fill=\"#fff\" stroke=\"#2d3e50\" stroke-width=\"2\"><path d=\"M90 80h150q35 8 0 22H105L75 55h20z\"/><path d=\"M160 92l-40 42h22l62-42z\"/></g></g></svg>",
+ "color": "#1f6fa8",
+ "tag": "Somewhere new is a few hours away."
+};
+</script>
+<script src="app.js"></script></body></html>
